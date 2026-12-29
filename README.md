@@ -1,5 +1,8 @@
 # Monopoly (Hasbro 1999) - PC Source Code
 
+
+![Monopoly_Hasbro_1999_Source_Code Architecture](docs/architecture.svg)
+
 ## Overview
 This repository contains the complete source code for the **1999 PC version of Monopoly** published by **Hasbro Interactive**. This was one of the most successful digital adaptations of the classic board game, featuring 3D graphics, animated tokens, and multiplayer support. The codebase represents a significant commercial game development effort from the late 1990s.
 
