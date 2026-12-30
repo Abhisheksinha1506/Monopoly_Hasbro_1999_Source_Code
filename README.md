@@ -1,28 +1,6 @@
 # Monopoly (Hasbro 1999) - PC Source Code
 
-![Monopoly_Hasbro_1999_Source_Code Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (C++/C)"]
-        UI["L_Seqncr.cpp, Rule.cpp"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["monopoly, PC3D, artlib"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Local Runtime"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Folder map of Monopoly_Hasbro_1999_Source_Code](docs/folder-map.svg)
 
 ## Overview
 This repository contains the complete source code for the **1999 PC version of Monopoly** published by **Hasbro Interactive**. This was one of the most successful digital adaptations of the classic board game, featuring 3D graphics, animated tokens, and multiplayer support. The codebase represents a significant commercial game development effort from the late 1990s.
